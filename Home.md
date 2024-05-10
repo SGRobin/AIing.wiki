@@ -8,3 +8,7 @@ I optimized the algorithm with the worm simulation and then used it on the simul
 https://github.com/SGRobin/AIing/assets/109284726/51bc9cd0-3c77-4363-b8f6-a56f4e46b3e2
 
 then I begun working on the Robot and built it using mg996 motors and arduino mega.
+the finished walk can be seen in the following video:
+
+https://github.com/SGRobin/AIing/assets/109284726/18361ab0-c80f-4108-b7ab-cbac0ab9cb9b
+
